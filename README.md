@@ -1,24 +1,14 @@
-# Cloud Control Group Demo Site
+# Cloud Control Group
 
-This is a free static demo website for Cloud Control Group.
+[View the demo](https://melshae2.github.io/cloud-control-group/) · [Read the case study](https://melshae2.github.io/cloud-control-group/#case-study) · [My portfolio](https://melshae2.github.io/)
 
-## Files
+A static site about reviewing cloud spend. The case study covers more than 43 TB of storage and an estimated $24,000 in potential annual savings. It groups recommendations by risk, effort and savings so a team can decide what to review first.
 
-- `index.html` — website content
-- `style.css` — website styling
+## Preview locally
 
-## Before publishing
+Open `index.html` in a browser. The site uses plain HTML and CSS with no dependencies. It displays a written case study and never connects to a cloud account.
 
-Replace these placeholders in `index.html`:
+- `index.html` contains the case study, review process and contact links.
+- `style.css` controls the responsive layout.
 
-- `your-email@example.com`
-- `https://www.linkedin.com/in/your-linkedin`
-
-## GitHub Pages setup
-
-1. Create a new GitHub repository named `cloud-control-group`.
-2. Upload `index.html` and `style.css` to the repository root.
-3. Go to Settings > Pages.
-4. Under Build and deployment, choose Deploy from a branch.
-5. Select `main` and `/root`, then save.
-6. Your demo link should look like: `https://YOUR-USERNAME.github.io/cloud-control-group/`.
+GitHub Pages publishes the root of the `main` branch.
